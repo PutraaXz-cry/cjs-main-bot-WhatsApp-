@@ -1,0 +1,20 @@
+{
+  "name": "cjs-main",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": ["whatsApp", "bot", "baileys"],
+  "author": "putracry",
+  "license": "ISC",
+  "description": "Bot WhatsApp Witj Baileys",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.0.0-rc13",
+    "chalk": "^5.6.2",
+    "dotenv": "^17.4.2",
+    "pino": "^10.3.1"
+  }
+}
